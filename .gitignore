@@ -1,0 +1,8 @@
+# Never distribute real keys
+.env
+*.key
+*.pem
+credentials*
+
+# OS cruft
+.DS_Store
