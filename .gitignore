@@ -6,3 +6,11 @@ credentials*
 
 # OS cruft
 .DS_Store
+
+# build tooling / temp renders
+node_modules/
+presentation/node_modules/
+presentation/*.tmp.png
+presentation/v2.*.png
+presentation/check.*.png
+presentation/slide.*.png

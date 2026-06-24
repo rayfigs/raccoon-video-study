@@ -3,7 +3,7 @@ marp: true
 theme: default
 paginate: true
 style: |
-  @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Raleway:wght@100;200;300;400&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Raleway:wght@100;200;300;400&family=IBM+Plex+Mono:wght@300;400;500&display=swap');
 
   :root {
     --accent: #ff8c1a; --accent-hover: #ffab4d;
@@ -60,6 +60,12 @@ style: |
   th { background: transparent !important; font-family:'Outfit'; font-weight:600; font-size: 0.82em; color: var(--label); text-transform: uppercase; letter-spacing: 0.08em; text-align: left; border: none; border-bottom: 1px solid var(--border); padding: 7px 10px; }
   td { background: transparent !important; padding: 7px 10px; border: none; border-bottom: 1px solid #0e0a05; color: var(--body); }
   td strong { color: var(--light); font-weight: 600; }
+
+  .code { background: #0a0703; border: 1px solid var(--border); border-radius: 10px; padding: 13px 15px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-size: 0.62em; line-height: 1.45; color: #b9ad9c; white-space: pre-wrap; }
+  .code .c-label { display:block; font-family:'Outfit'; font-weight:700; font-size:0.92em; letter-spacing:0.12em; text-transform:uppercase; color: var(--accent); margin-bottom:7px; }
+  .code .dim { color: var(--muted); }
+  .code .hi { color: var(--light); }
+  .steplabel { font-family:'Outfit'; font-weight:800; font-size:0.6em; color:var(--accent); letter-spacing:0.1em; text-transform:uppercase; }
 
   footer { color: var(--muted); font-size: 0.6em; }
 footer: 'My Feet Keep Filing Complaints — Making-Of'
@@ -313,6 +319,54 @@ The shape is always: a **heavy start frame** (carries the whole look) + a **tiny
 </div>
 
 <p style="margin-top:12px; color:var(--label); font-size:0.74em;">"Obvious claymation, not a real person" clears the model's realistic-human safety filter. AI video is dice — roll, check, roll again until usable.</p>
+
+---
+
+### Worked example · part 1
+
+## The raccoon reveal — from prompt to still
+
+<div class="row" style="margin-top:6px;">
+<div class="col" style="flex:0 0 210px; text-align:center;">
+<img src="./media/SB021.png" class="frame" style="width:100%;"/>
+<p style="font-size:0.6em; color:var(--muted); margin-top:6px;">SB021.png — the hero still</p>
+</div>
+<div class="col">
+<span class="steplabel">Step 1 — generate the still (Gemini, conditioned on the design boards)</span>
+<div class="code" style="margin-top:8px;">
+<span class="dim">[ locked style block ]</span> Stop-frame clay animation, handmade clay characters with visible fingerprints, warm practical lighting, dark blue shadows, amber practical lights, grounded suburban realism, deadpan comedy.
+<span class="hi">THE RACCOON:</span> tiny clay utility worker, dark gray fur, scratched yellow hard hat, oversized utility belt, frantic, overwhelmed.
+<span class="hi">SHOT:</span> Full raccoon reveal. A cramped control room inside the nervous system — consoles, gauges, a complaints board, amber light.
+<span class="dim">Negative:</span> no text, no glossy CGI, no Pixar polish.
+</div>
+<p style="font-size:0.7em; color:var(--label); margin-top:10px;">That still is now the <strong>start frame</strong>. Next, it gets paste into Higgsfield to move. →</p>
+</div>
+</div>
+
+---
+
+### Worked example · part 2
+
+## Paste into Higgsfield — make it move
+
+<div class="row" style="margin-top:6px;">
+<div class="col">
+<span class="steplabel">Step 2 — start frame = the still · then paste this</span>
+<div class="code" style="margin-top:8px;">
+<span class="c-label">A · Style block (prepend every shot)</span>Native vertical 9:16, stop-frame clay animation, visible fingerprints, miniature practical sets, warm tungsten + 3am blue, 35mm film grain, amber practical lights, deadpan. THE RACCOON: dark gray fur, scratched yellow hard hat, oversized utility belt, overwhelmed. <span class="dim">Negative: no text, no glossy CGI, no Pixar polish, no neon.</span>
+</div>
+<div class="code" style="margin-top:10px;">
+<span class="c-label">B · End-frame line (where the shot lands)</span><span class="hi">SB021-end</span> — Full raccoon reveal complete, yellow hard hat catching the amber light, utility belt swinging, overwhelmed mid-turn.
+</div>
+</div>
+<div class="col" style="flex:0 0 200px;">
+<div class="card">
+<h3 style="margin-bottom:8px;">The move</h3>
+<p>Drop <strong>SB021.png</strong> as the start frame. Paste <strong>A</strong>, then <strong>B</strong>. Higgsfield interpolates the gap — the raccoon turns and the hat catches the light.</p>
+</div>
+<p style="font-size:0.62em; color:var(--muted); margin-top:10px;">Full style block + every end-frame line live in the kit: <strong>prompts/MASTER-PROMPTS.md</strong> and <strong>03-VIDEO.md</strong>.</p>
+</div>
+</div>
 
 ---
 
