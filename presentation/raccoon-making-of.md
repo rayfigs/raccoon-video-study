@@ -106,7 +106,7 @@ How one tired guy, a nervous system, and a **raccoon in a hard hat** got made �
 <video src="./media/final.mp4" controls poster="./media/SB005.png" style="width:100%; height:100%; object-fit:cover; display:block;"></video>
 </div>
 
-<p style="margin-top:12px; color: var(--muted); font-size:0.72em; text-align:center;">60s · vertical 9:16 · clay look · raccoon reveal at the halfway mark</p>
+<p style="margin-top:12px; color: var(--muted); font-size:0.72em; text-align:center;">64s · vertical 9:16 · clay look · raccoon reveal at the halfway mark</p>
 
 ---
 
@@ -425,13 +425,15 @@ The current cut and the frames go on **one lean web page**. Open it on a phone, 
 <!-- _class: lead -->
 <!-- _footer: '' -->
 
-<div class="kicker">What the 26 versions taught us</div>
+<div class="kicker">What the 33 versions taught us</div>
 
 # Lessons learned
 
 <div class="divider"></div>
 
-26 cuts. 106 seconds of mush became 60 tight seconds.
+33 cuts. 106 seconds of mush became 64 tight seconds.
+
+The method: block a rough skeleton end to end, then layer pass after pass on top until the feel is right — the same way animation is built.
 
 ---
 
@@ -496,8 +498,8 @@ The current cut and the frames go on **one lean web page**. Open it on a phone, 
 <div class="pill-row">
   <div class="pill"><strong>106s</strong> first rough</div>
   <span class="arr" style="color:var(--accent); font-size:1.4em;">→</span>
-  <div class="pill"><strong>60s</strong> final cut</div>
-  <div class="pill"><strong>26</strong> versions</div>
+  <div class="pill"><strong>64s</strong> final cut</div>
+  <div class="pill"><strong>33</strong> versions</div>
   <div class="pill"><strong>36</strong> panels</div>
   <div class="pill"><strong>14</strong> VO lines</div>
 </div>
